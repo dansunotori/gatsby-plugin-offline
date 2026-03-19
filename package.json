@@ -1,0 +1,24 @@
+{
+  "name": "gatsby-plugin-offline",
+  "description": "Forked gatsby-plugin-offline with Workbox v7. Local plugin for samexpert-com.",
+  "version": "7.0.0",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.10",
+    "gatsby-core-utils": "^4.12.1",
+    "glob": "^7.2.3",
+    "idb-keyval": "^3.2.0",
+    "lodash": "^4.17.21",
+    "workbox-build": "^7.4.0"
+  },
+  "peerDependencies": {
+    "gatsby": "^5.0.0-next",
+    "react": "^18.0.0 || ^0.0.0",
+    "react-dom": "^18.0.0 || ^0.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
