@@ -74,7 +74,8 @@ function runtimeCachingToRegisterRoute(entry) {
     patternStr = `new RegExp(${JSON.stringify(entry.urlPattern)})`
   }
 
-  return `workbox.routing.registerRoute(${patternStr}, new workbox.strategies.${entry.handler}(), 'GET');`
+  const optionsStr = entry.options ? JSON.stringify(entry.options) : ''
+  return `workbox.routing.registerRoute(${patternStr}, new workbox.strategies.${entry.handler}(${optionsStr}), 'GET');`
 }
 
 exports.onPostBuild = async function (
