@@ -1,8 +1,7 @@
 {
-  "name": "gatsby-plugin-offline",
-  "description": "Forked gatsby-plugin-offline with Workbox v7. Local plugin for samexpert-com.",
+  "name": "@dansunotori/gatsby-plugin-offline",
+  "description": "Forked gatsby-plugin-offline with Workbox v7.",
   "version": "7.0.0",
-  "private": true,
   "license": "MIT",
   "main": "index.js",
   "dependencies": {
