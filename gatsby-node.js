@@ -190,7 +190,7 @@ exports.onPostBuild = async function (
 
   // Read sw-template.js and replace placeholders
   let swTemplate = fs.readFileSync(
-    path.join(__dirname, 'sw-template.js'),
+    path.join(__dirname, 'sw-template.txt'),
     'utf8'
   )
   swTemplate = swTemplate

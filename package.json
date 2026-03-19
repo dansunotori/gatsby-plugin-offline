@@ -1,6 +1,6 @@
 {
   "name": "@dansunotori/gatsby-plugin-offline",
-  "version": "7.0.0",
+  "version": "7.0.1",
   "description": "Forked gatsby-plugin-offline with Workbox v7.",
   "repository": {
     "type": "git",
