@@ -91,10 +91,23 @@ exports.onPostBuild = async function (
   const rootDir = 'public'
 
   // Get exact asset filenames for app and offline app shell chunks
+  // Find the app-shell chunk dynamically — the chunk name varies depending on
+  // whether the package is installed as scoped (@org/name) or unscoped
+  const stats = readStats()
+  const appShellChunk = Object.keys(stats.assetsByChunkName).find(name =>
+    name.includes('gatsby-plugin-offline-app-shell-js')
+  )
+  if (!appShellChunk) {
+    reporter.panic(
+      'gatsby-plugin-offline: could not find app-shell chunk in webpack stats. ' +
+        'Available chunks: ' +
+        Object.keys(stats.assetsByChunkName).join(', ')
+    )
+  }
   const files = getAssetsForChunks([
     'app',
     'webpack-runtime',
-    'component---node-modules-gatsby-plugin-offline-app-shell-js',
+    appShellChunk,
   ])
   const appFile = files.find(file => file.startsWith('app-'))
 

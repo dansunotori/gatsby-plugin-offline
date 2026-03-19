@@ -1,9 +1,21 @@
 {
   "name": "@dansunotori/gatsby-plugin-offline",
-  "description": "Forked gatsby-plugin-offline with Workbox v7.",
   "version": "7.0.0",
-  "license": "MIT",
+  "description": "Forked gatsby-plugin-offline with Workbox v7.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dansunotori/gatsby-plugin-offline.git"
+  },
   "main": "index.js",
+  "keywords": [
+    "gatsby",
+    "gatsbyjs",
+    "gatsby-plugin",
+    "offline",
+    "service-worker",
+    "workbox"
+  ],
+  "license": "MIT",
   "dependencies": {
     "cheerio": "^1.0.0-rc.10",
     "gatsby-core-utils": "^4.12.1",
